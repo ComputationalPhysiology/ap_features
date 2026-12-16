@@ -12,6 +12,8 @@
 
 Parts of this library is written in `numba` and is therefore highly performant. This is useful if you want to do feature calculations on a large number of traces.
 
+<img width="800" height="500" alt="ap_features" src="https://github.com/user-attachments/assets/ab931cf1-171e-44a2-ac59-fda0ded97c9e" />
+
 ## Quick start
 
 ```python
