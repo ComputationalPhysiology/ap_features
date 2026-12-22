@@ -22,7 +22,7 @@ repos:
       - id: add-trailing-comma
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: 'v0.17.6'
+    rev: 'v0.17.8'
     hooks:
        # Run the linter.
       - id: ruff-check
@@ -32,12 +32,12 @@ repos:
 
 
   - repo: https://github.com/pre-commit/mirrors-mypy
-    rev: v2.4.1
+    rev: v2.5.0
     hooks:
       - id: mypy
 
   - repo: https://github.com/streetsidesoftware/cspell-cli
-    rev: v10.5.0
+    rev: v10.7.0
     hooks:
       - id: cspell
         files: src/|docs/(.+).md|docs/source/(.+).ipynb|tests|README.md
